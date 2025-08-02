@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coin Dice - Customizable Coin Flip</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-coins"></i> Coin Dice</h1>
+            <p>Customize your coin and flip it!</p>
+        </header>
+
+        <div class="main-content">
+            <div class="coin-section">
+                <div class="coin-container">
+                    <div class="coin" id="coin">
+                        <div class="side front">
+                            <span id="front-text">HEAD</span>
+                        </div>
+                        <div class="side back">
+                            <span id="back-text">TAIL</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <button class="flip-btn" id="flipBtn">
+                    <i class="fas fa-sync-alt"></i>
+                    Flip Coin
+                </button>
+                
+                <div class="result" id="result"></div>
+            </div>
+
+            <div class="customization-section">
+                <h2>Customize Your Coin</h2>
+                <div class="customization-form">
+                    <div class="input-group">
+                        <label for="frontSide">Front Side:</label>
+                        <input type="text" id="frontSide" placeholder="Enter front side text" value="HEAD">
+                    </div>
+                    <div class="input-group">
+                        <label for="backSide">Back Side:</label>
+                        <input type="text" id="backSide" placeholder="Enter back side text" value="TAIL">
+                    </div>
+                    
+                    <div class="color-section">
+                        <h3>Coin Colors</h3>
+                        <div class="color-inputs">
+                            <div class="input-group">
+                                <label for="frontColor">Front Color:</label>
+                                <input type="color" id="frontColor" value="#ff6b6b">
+                            </div>
+                            <div class="input-group">
+                                <label for="backColor">Back Color:</label>
+                                <input type="color" id="backColor" value="#4834d4">
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="font-section">
+                        <h3>Font Size</h3>
+                        <div class="input-group">
+                            <label for="fontSize">Font Size:</label>
+                            <select id="fontSize">
+                                <option value="0.8rem">ExtraSmall</option>
+                                <option value="1rem">Small</option>
+                                <option value="1.2rem" selected>Medium</option>
+                                <option value="1.5rem">Large</option>
+                                <option value="1.8rem">Extra Large</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <button class="update-btn" id="updateBtn">
+                        <i class="fas fa-edit"></i>
+                        Update Coin
+                    </button>
+                </div>
+            </div>
+
+            <div class="history-section">
+                <h2>Flip History</h2>
+                <div class="history-list" id="historyList">
+                    <p class="no-history">No flips yet. Try flipping the coin!</p>
+                </div>
+                <button class="clear-btn" id="clearBtn">
+                    <i class="fas fa-trash"></i>
+                    Clear History
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html> 
